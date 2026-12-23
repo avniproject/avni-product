@@ -16,7 +16,7 @@
     "chalk": "^5.4.1",
     "jest": "^29.7.0",
     "lodash": "^4.17.21",
-    "simple-git": "3.27.0",
+    "simple-git": "4.0.1",
     "ts-jest": "^29.2.6",
     "ts-node": "^10.9.2",
     "typescript": "^5.8.2"
